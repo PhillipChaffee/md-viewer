@@ -54,7 +54,7 @@ jobs:
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}-full-lint-code
       cancel-in-progress: true
-    uses: PhillipChaffee/full-lint/.github/workflows/rust.yml@592b7ff6acf5f0b0461ce9add9b12c4dc5d5abda
+    uses: PhillipChaffee/full-lint/.github/workflows/rust.yml@756cfcbaae4d4af872b1ae98b85b0f1e8f88829c
     with:
       hygiene: false
       # Every code gate builds eframe, typst and merman, and the coverage
@@ -76,7 +76,7 @@ jobs:
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}-full-lint-hygiene
       cancel-in-progress: true
-    uses: PhillipChaffee/full-lint/.github/workflows/rust.yml@592b7ff6acf5f0b0461ce9add9b12c4dc5d5abda
+    uses: PhillipChaffee/full-lint/.github/workflows/rust.yml@756cfcbaae4d4af872b1ae98b85b0f1e8f88829c
     with:
       code: false
 
